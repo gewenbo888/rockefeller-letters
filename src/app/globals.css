@@ -1,0 +1,143 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --void: #0a0808;
+  --vital: #d4af55;
+  --pulse: #c4304a;
+  --bio:   #2eb88c;
+  --clinical: #8aa5bf;
+  --neuro: #8a5bb3;
+  --ghost: #ede0c0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--void);
+  color: var(--ghost);
+}
+
+body {
+  background-color: #0a0808;
+  background-image:
+    radial-gradient(ellipse 1200px 760px at 12% -8%,  rgba(212, 175, 85, 0.20), transparent 60%),
+    radial-gradient(ellipse 1000px 540px at 90% 6%,   rgba(196,  48, 74, 0.10), transparent 62%),
+    radial-gradient(ellipse 1100px 640px at 80% 96%,  rgba(138,  91, 179, 0.12), transparent 60%),
+    radial-gradient(ellipse 1300px 720px at 24% 118%, rgba( 46, 184, 140, 0.07), transparent 60%);
+  font-family: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: 0.005em;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: rgba(212, 175, 85, 0.40); color: #fff8e3; }
+
+/* display — high-contrast Gilded Age serif */
+.display { font-family: "Playfair Display", "Cormorant Garamond", ui-serif, Georgia, serif; font-weight: 600; letter-spacing: -0.005em; }
+.zh      { font-family: "Noto Serif SC", serif; font-weight: 500; letter-spacing: 0; }
+.label-mono {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  letter-spacing: 0.28em; text-transform: uppercase; font-size: 0.62rem; color: #e8c466;
+}
+.mono { font-family: "JetBrains Mono", ui-monospace, monospace; }
+
+/* antique gold — the book accent */
+.vital-text {
+  color: #f3d77c;
+  text-shadow: 0 0 26px rgba(212, 175, 85, 0.55), 0 0 80px rgba(168, 134, 56, 0.30);
+}
+.pulse-text {
+  color: #e87a93;
+  text-shadow: 0 0 22px rgba(196, 48, 74, 0.55);
+}
+.bio-text {
+  color: #80e1c0;
+  text-shadow: 0 0 22px rgba(46, 184, 140, 0.55);
+}
+.neuro-text {
+  color: #c5acd9;
+  text-shadow: 0 0 22px rgba(138, 91, 179, 0.55);
+}
+.clinical-text {
+  color: #c8d6e3;
+  text-shadow: 0 0 22px rgba(138, 165, 191, 0.55);
+}
+
+/* glass instrument panel — deep ink with a faint gold edge */
+.holo {
+  background: linear-gradient(155deg, rgba(40, 32, 26, 0.62), rgba(10, 8, 8, 0.92));
+  border: 1px solid rgba(232, 196, 102, 0.14);
+  backdrop-filter: blur(10px);
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+.holo:hover { border-color: rgba(212, 175, 85, 0.40); box-shadow: 0 0 40px -16px rgba(212, 175, 85, 0.5); }
+
+/* a letter page — warm cream parchment-style card */
+.paper {
+  background:
+    repeating-linear-gradient(0deg, rgba(74, 63, 48, 0.06), rgba(74, 63, 48, 0.06) 1px, transparent 1px, transparent 38px),
+    linear-gradient(165deg, rgba(247, 238, 216, 0.95), rgba(237, 224, 192, 0.94));
+  color: #28201a;
+  border: 1px solid rgba(168, 134, 56, 0.30);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.6), 0 24px 60px -28px rgba(0,0,0,0.7);
+}
+.paper-zh { font-family: "Noto Serif SC", serif; }
+.paper-en { font-family: "Playfair Display", "Cormorant Garamond", ui-serif, serif; }
+
+/* the book's divider — gold → oxblood → emerald → plum */
+.rule-life {
+  background: linear-gradient(90deg, transparent, rgba(212,175,85,0.7) 14%, rgba(196,48,74,0.55) 42%, rgba(46,184,140,0.50) 70%, rgba(138,91,179,0.45) 92%, transparent);
+}
+
+/* a faint book-spine grid */
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(212, 175, 85, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(212, 175, 85, 0.04) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* animations */
+@keyframes flow { to { stroke-dashoffset: -36; } }
+.flow { stroke-dasharray: 4 8; animation: flow 1.4s linear infinite; }
+
+@keyframes pulseGlow { 0%,100% { opacity: 0.45; } 50% { opacity: 1; } }
+.pulse-anim { animation: pulseGlow 2.4s ease-in-out infinite; }
+
+@keyframes beat { 0%,100% { transform: scale(1); } 14% { transform: scale(1.16); } 28% { transform: scale(1); } 42% { transform: scale(1.1); } 56% { transform: scale(1); } }
+.beat { animation: beat 1.6s ease-in-out infinite; transform-origin: center; }
+
+@keyframes drift { 0% { transform: translateY(0); } 50% { transform: translateY(-10px); } 100% { transform: translateY(0); } }
+.drift { animation: drift 7s ease-in-out infinite; }
+
+@keyframes riseIn { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+.rise-in { animation: riseIn 0.9s cubic-bezier(0.2,0.7,0.2,1) both; }
+.lang-fade { animation: riseIn 0.42s ease both; }
+
+@keyframes ticker { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+.ticker { animation: ticker 55s linear infinite; }
+
+@keyframes breathe { 0%,100% { transform: scale(1); opacity: 0.78; } 50% { transform: scale(1.05); opacity: 1; } }
+.breathe { animation: breathe 7s ease-in-out infinite; transform-origin: center; }
+
+@keyframes shimmer { 0%,100% { opacity: 0.6; } 50% { opacity: 1; } }
+.shimmer { animation: shimmer 4.5s ease-in-out infinite; }
+
+@keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+.caret { animation: blink 1s step-end infinite; }
+
+/* drop-cap on letter opening paragraphs */
+.dropcap::first-letter {
+  font-family: "Playfair Display", "Cormorant Garamond", serif;
+  font-size: 4.6rem;
+  line-height: 0.85;
+  float: left;
+  padding: 0.35rem 0.7rem 0 0;
+  color: #d4af55;
+  text-shadow: 0 0 22px rgba(212, 175, 85, 0.35);
+  font-weight: 600;
+}
+
+::-webkit-scrollbar { width: 10px; background: #0a0808; }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #28201a, #43352a); border-radius: 5px; }
+::-webkit-scrollbar-thumb:hover { background: #a88638; }
