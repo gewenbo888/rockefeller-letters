@@ -392,39 +392,42 @@ function Engine() {
             <T v={{ en: "SOVEREIGN INFRASTRUCTURE · 0% PLATFORM FEE", zh: "主权基础设施 · 零中介抽成" }} />
           </div>
           <h3 className="display text-2xl text-ghost-50 md:text-3xl">
-            <T v={{ en: "Own Your Capital, Code & Revenue Rails", zh: "掌控你的资本、代码与现金流管道" }} />
+            <T v={{ en: "Stop Losing $400+/mo on 12% Platform Fees", zh: "别再让 12% 平台抽成每月吞掉 $400+ 现金流" }} />
           </h3>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-ghost-300">
             <T v={{
-              en: "Platform fees cost solo founders 10%-30% plus 40 hours of billing glue, so after 180 tests we built the 180,000-word Reality Sovereignty bundle ($29) and 79-tool Sovereign AI Hub ($59 vs $1,663 — save $1,604 across 77 kits) with 0%-fee USDC/USDT, PayPal & WeChat/Alipay checkout.",
-              zh: "别再被平台抽走 10%-30% 佣金和浪费数十小时踩坑：经过 180 次以上真实环境验证，18万字《现实主权》典藏版 ($29/¥99) 与 79 工具 Sovereign AI 77件套源码 ($59 对比单买 $1,663 立省 $1,604) 支持 5链 USDC/USDT、PayPal 与微信支付宝 0 抽成秒发，所以独立开发者能直接掌控现金流。",
+              en: "Renting fragmented SaaS & AI APIs drains $1,739 and 20+ hours every week, however closed wrappers lock you out of your own margins. After 30 days auditing 83 live tools, step 1 is bundling all 81 self-hosted Node/CLI kits ($59 vs $1,739 — save $1,680) plus the 180k-word Reality Sovereignty Digital OS ($29) with 0%-fee 5-chain USDC/USDT, PayPal & WeChat/Alipay checkout.",
+              zh: "散买各类 SaaS 与 AI API 每月烧掉 $1,739 和每周 20+ 小时，但是闭源套壳平台依然锁死你的利润率。耗时 30 天实测 83 款在线工具后，第 1 步是直接把 81 套自托管 Node/CLI 源码包（$59 对比单买 $1,739 立省 $1,680）与 18 万字《现实主权》数字 OS（¥99 / $29）打包交付，支持 5 链 USDC/USDT、PayPal 与微信支付宝 0 抽成秒发。",
             }} />
           </p>
           <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
-            <a href="https://psyverse.fun/pay?src=rockefeller-letters" target="_blank" rel="noopener noreferrer" className="block rounded-lg border border-vital-500/25 bg-ink-900/60 p-5 hover:border-vital-400 transition">
+            <a href="https://psyverse.fun/pay?src=rockefeller-letters&sku=master" target="_blank" rel="noopener noreferrer" className="block rounded-lg border border-vital-500/25 bg-ink-900/60 p-5 hover:border-vital-400 transition">
               <div className="font-mono text-[0.65rem] uppercase tracking-[0.2em] text-vital-400">
-                <T v={{ en: "FLAGSHIP TREATISE · $29 / ¥99", zh: "旗舰著作 · ¥99 / $29" }} />
+                <T v={{ en: "FLAGSHIP TREATISE · $29 / $49 · ¥99 / ¥199", zh: "旗舰著作 · ¥99 / ¥199 · $29 / $49" }} />
               </div>
               <div className="display mt-1 text-lg text-ghost-50">
-                <T v={{ en: "Reality Sovereignty Digital Edition →", zh: "《现实主权》五卷本数字自贩机 →" }} />
+                <T v={{ en: "Reality Sovereignty Digital Edition (?sku=master) →", zh: "《现实主权》五卷本数字自贩机 (?sku=master) →" }} />
               </div>
               <p className="mt-1 text-xs text-ghost-300">
                 <T v={{ en: "94-page vector PDF + offline Web-Book + Obsidian bi-directional vault.", zh: "94 页精排矢量 PDF + 离线交互 Web-Book + Obsidian 双链知识库。" }} />
               </p>
             </a>
-            <a href="https://sovereign-ai.psyverse.fun/?src=rockefeller-letters" target="_blank" rel="noopener noreferrer" className="block rounded-lg border border-vital-500/25 bg-ink-900/60 p-5 hover:border-vital-400 transition">
+            <a href="https://psyverse.fun/pay?src=rockefeller-letters&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="block rounded-lg border border-vital-500/25 bg-ink-900/60 p-5 hover:border-vital-400 transition">
               <div className="font-mono text-[0.65rem] uppercase tracking-[0.2em] text-vital-400">
-                <T v={{ en: "PRODUCTION BUNDLE · $59 VS $1,663", zh: "生产源码合辑 · $59 对比 $1,663" }} />
+                <T v={{ en: "PRODUCTION BUNDLE · $59 VS $1,739 (SAVE $1,680)", zh: "生产源码合辑 · $59 对比 $1,739（立省 $1,680）" }} />
               </div>
               <div className="display mt-1 text-lg text-ghost-50">
-                <T v={{ en: "Sovereign AI Hub (79 Tools · 77 Kits) →", zh: "Sovereign AI Hub（79 工具 · 77 源码包）→" }} />
+                <T v={{ en: "Sovereign AI Hub (83 Tools · 81 Kits) →", zh: "Sovereign AI Hub（83 工具 · 81 源码包）→" }} />
               </div>
               <p className="mt-1 text-xs text-ghost-300">
-                <T v={{ en: "79 live Base USDC x402 APIs & MCP endpoints plus 77 self-hosted kits.", zh: "79 款在线 Base USDC x402 API & MCP 端点 + 77 套自托管源码包。" }} />
+                <T v={{ en: "83 live Base USDC x402 APIs & MCP endpoints plus 81 self-hosted kits.", zh: "83 款在线 Base USDC x402 API & MCP 端点 + 81 套自托管源码包。" }} />
               </p>
             </a>
           </div>
           <div className="mt-5 flex flex-wrap gap-6 font-mono text-xs text-ghost-400">
+            <a href="https://sovereign-ai.psyverse.fun/?src=rockefeller-letters" target="_blank" rel="noopener noreferrer" className="hover:text-vital-300">
+              <T v={{ en: "Sovereign AI Hub ↗", zh: "Sovereign AI Hub 工具总站 ↗" }} />
+            </a>
             <a href="https://ai-for-money.psyverse.fun/?src=rockefeller-letters" target="_blank" rel="noopener noreferrer" className="hover:text-vital-300">
               <T v={{ en: "AI for Money Playbooks ↗", zh: "AI 搞钱实战配方库 ↗" }} />
             </a>
